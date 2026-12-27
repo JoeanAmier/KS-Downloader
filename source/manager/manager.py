@@ -2,10 +2,12 @@ from re import compile, sub
 from shutil import rmtree, move
 from typing import TYPE_CHECKING
 
+from curl_cffi.requests import Cookies
+
 from ..tools import base_client, remove_empty_directories
 from ..variable import (
     PC_PAGE_HEADERS,
-    PC_DATA_HEADERS,
+    # PC_DATA_HEADERS,
 )
 
 if TYPE_CHECKING:
@@ -16,6 +18,12 @@ if TYPE_CHECKING:
 
 class Manager:
     NAME = compile(r"[^\u4e00-\u9fffa-zA-Z0-9-_！？，。；：“”（）《》]")
+    COOKIE_DOMAINS = (
+        ".kuaishou.com",
+        ".kuaishou.cn",
+        ".chenzhongtech.com",
+        ".chenzhongtech.cn",
+    )
 
     def __init__(
         self,
@@ -56,7 +64,7 @@ class Manager:
             impersonate=impersonate,
             timeout=timeout,
             proxy=proxy,
-            cookies=cookies,
+            cookies=self.__create_cookie_jar(cookies),
             headers=PC_PAGE_HEADERS,
         )
         # self.client_api = base_client(
@@ -84,6 +92,18 @@ class Manager:
         self.mapping_data = mapping_data
         self.max_workers = max_workers
         self.__create_folder()
+
+    @staticmethod
+    def __create_cookie_jar(cookies: dict) -> Cookies:
+        jar = Cookies()
+        for domain in Manager.COOKIE_DOMAINS:
+            for key, value in cookies.items():
+                jar.set(
+                    key,
+                    value,
+                    domain=domain,
+                )
+        return jar
 
     def __create_folder(self):
         self.temp.mkdir(exist_ok=True)
