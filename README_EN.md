@@ -13,7 +13,7 @@
 <img src="https://img.shields.io/badge/Sourcery-enabled-884898?style=flat-square&color=1890ff" alt="">
 <img alt="Docker Pulls" src="https://img.shields.io/docker/pulls/joeanamier/ks-downloader?style=flat-square&color=badc58">
 <br>
-<p>🔥 <b>KuaiShou Posts Download Tool: </b>Completely free and open-source, based on curl_cffi module, for downloading KuaiShou video and image files!</p>
+<p>🔥 <b>KuaiShou Posts Download Tool: </b>based on curl_cffi module, for downloading KuaiShou video and image files!</p>
 </div>
 <hr>
 <h1>📑 Project Features</h1>
@@ -46,9 +46,9 @@
 <p>⭐ This project includes GitHub Actions for automatic builds - users can compile latest source code into executables anytime!</p>
 <p>⭐ For the automatic building executable files tutorial, please refer to the <code>Build of Executable File Guide</code> section of this document. If you need a more detailed step-by-step tutorial with illustrations, please <a href="https://mp.weixin.qq.com/s/TorfoZKkf4-x8IBNLImNuw">check out this article</a>!</p>
 <p><strong>Note: Due to the macOS platform's executable file <code>main</code> not being code-signed, it will be restricted by system security measures on first run. Please execute the command <code>xattr -cr project_folder_path</code> in the terminal to remove the security flag, after which it can run normally.</strong></p>
-<p>Default download path: <code>.\_internal\Volume\Download</code><br>Configuration file: <code>.\_internal\Volume\config.yaml</code></p>
+<p>Default download path: <code>.\Volume\Download</code><br>Configuration file: <code>.\Volume\config.yaml</code></p>
 <h3>Update Methods</h3>
-<p><strong>Method 1:</strong> Download and extract the files, then copy the old version of the <code>_internal\Volume</code> folder into the new version's <code>_internal</code> folder.</p>
+<p><strong>Method 1:</strong> Download and extract the files, then copy the old version's <code>Volume</code> folder into the new version's program root directory.</p>
 <p><strong>Method 2:</strong> Download and extract the files (do not run the program), then copy all files and directly overwrite the old version.</p>
 <h2>⌨️ Source Code Execution</h2>
 <ol>

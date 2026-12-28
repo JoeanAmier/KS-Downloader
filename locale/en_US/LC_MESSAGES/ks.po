@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KS-Downloader V1.6\n"
 "Report-Msgid-Bugs-To: <yonglelolu@foxmail.com>\n"
-"POT-Creation-Date: 2026-07-05 09:45+0800\n"
+"POT-Creation-Date: 2026-12-28 19:03+0800\n"
 "PO-Revision-Date: 2025-03-22 10:49+0800\n"
 "Last-Translator: <yonglelolu@foxmail.com>\n"
 "Language-Team: English\n"
@@ -20,10 +20,6 @@ msgstr ""
 #: C:\Users\You\PycharmProjects\KS-Downloader\source\app\app.py:103
 msgid "请输入快手账号链接："
 msgstr "Please enter KuaiShou account link: "
-
-#: C:\Users\You\PycharmProjects\KS-Downloader\source\app\app.py:117
-msgid "读取并写入 Cookie 成功！"
-msgstr "Cookie read and written successfully!"
 
 #: C:\Users\You\PycharmProjects\KS-Downloader\source\app\app.py:113
 msgid "请输入快手作品链接："
@@ -40,10 +36,6 @@ msgstr "Enable"
 #: C:\Users\You\PycharmProjects\KS-Downloader\source\app\app.py:149
 msgid "禁用"
 msgstr "Disable"
-
-#: C:\Users\You\PycharmProjects\KS-Downloader\source\app\app.py:142
-msgid "从浏览器读取 Cookie"
-msgstr "Read Cookie from browser"
 
 #: C:\Users\You\PycharmProjects\KS-Downloader\source\app\app.py:154
 msgid "批量下载链接作品"
@@ -213,59 +205,59 @@ msgstr "name_length is too small"
 msgid "impersonate 参数无效"
 msgstr "Invalid impersonate parameter"
 
-#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:128
+#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:129
 #, python-brace-format
 msgid "作品 {detail_id} 存在下载记录，跳过下载！"
 msgstr "posts {detail_id} exists in download history, skipping!"
 
-#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:138
-#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:204
+#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:139
+#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:205
 #: C:\Users\You\PycharmProjects\KS-Downloader\source\extract\extractor.py:174
 #: C:\Users\You\PycharmProjects\KS-Downloader\source\extract\extractor.py:323
 msgid "视频"
 msgstr "Video"
 
-#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:146
-#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:231
+#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:147
+#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:232
 #: C:\Users\You\PycharmProjects\KS-Downloader\source\extract\extractor.py:108
 #: C:\Users\You\PycharmProjects\KS-Downloader\source\extract\extractor.py:326
 msgid "图片"
 msgstr "Image"
 
-#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:155
+#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:156
 msgid "未知的作品类型"
 msgstr "Unknown posts type"
 
-#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:183
+#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:184
 msgid "音乐"
 msgstr "Music"
 
-#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:252
-#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:264
+#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:253
+#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:265
 msgid "封面"
 msgstr "Cover"
 
-#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:286
+#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:287
 #, python-brace-format
 msgid "【{type}】{name} 下载链接为空"
 msgstr "【{type}】{name} download link is empty"
 
-#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:302
+#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:303
 #, python-brace-format
 msgid "【{type}】{name} 缓存异常，重新下载"
 msgstr "【{type}】{name} cache error, re-downloading"
 
-#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:327
+#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:334
 #, python-brace-format
 msgid "【{type}】{name} 下载完成"
 msgstr "【{type}】{name} download completed"
 
-#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:339
+#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:346
 #, python-brace-format
 msgid "未知的文件类型：{content_type}"
 msgstr "Unknown file type: {content_type}"
 
-#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:356
+#: C:\Users\You\PycharmProjects\KS-Downloader\source\downloader\downloader.py:363
 #, python-brace-format
 msgid "{filename} 已存在，跳过下载"
 msgstr "{filename} already exists, skipping download"
@@ -534,3 +526,9 @@ msgstr ""
 "\n"
 "- **text**: Text containing the work link; required parameter\n"
 "- **proxy**: The proxy used when making requests; optional parameter\n"
+
+#~ msgid "读取并写入 Cookie 成功！"
+#~ msgstr "Cookie read and written successfully!"
+
+#~ msgid "从浏览器读取 Cookie"
+#~ msgstr "Read Cookie from browser"
